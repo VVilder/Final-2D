@@ -11,10 +11,10 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Played well, the level looked nice and kicking stuff felt good. Only thing is the explosions were super loud. No other bugs found though.
 
 #### Report 2
-TODO.
+jumps felt a bit strange, collision and placement of the walls felt weird some areas you couldnt jump properly through.
 
 ### Milestone 2
 #### Report 1
